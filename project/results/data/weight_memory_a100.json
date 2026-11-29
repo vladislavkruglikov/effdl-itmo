@@ -1,0 +1,16 @@
+{
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "shape": [
+    2048,
+    2048
+  ],
+  "group_size": 128,
+  "fp16_weight_bytes": 8388608,
+  "packed_int4_weight_bytes": 2097152,
+  "fp16_scale_bytes": 65536,
+  "int4_total_bytes": 2162688,
+  "fp16_cuda_allocated_bytes": 8388608,
+  "int4_cuda_allocated_bytes": 2162688,
+  "weight_compression": 4.0,
+  "compression_with_scales": 3.878787878787879
+}

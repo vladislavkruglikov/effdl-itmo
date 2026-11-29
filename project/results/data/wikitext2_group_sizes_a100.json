@@ -1,0 +1,83 @@
+{
+  "model": "unsloth/Llama-3.2-1B-Instruct",
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1/test",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.1+cu132",
+  "unit": "one nonempty dataset record per forward, no truncation or padding",
+  "batch_size": 1,
+  "perplexity_aggregation": "arithmetic mean of per-record perplexities",
+  "add_special_tokens": true,
+  "dataset_rows": 4358,
+  "scored_records": 2891,
+  "min_input_tokens": 3,
+  "max_input_tokens": 555,
+  "input_tokens": 291827,
+  "bf16": {
+    "perplexity": 1436.4463371657293,
+    "token_weighted_perplexity": 26.628205106527066,
+    "scored_tokens": 288936,
+    "forward_tokens": 291827,
+    "forward_seconds": 84.40854944229126,
+    "forward_tokens_per_second": 3457.3156620765926,
+    "model_storage_bytes": 2471628928,
+    "peak_cuda_allocated_bytes": 2625839616
+  },
+  "autotune": {
+    "warmup_ms": 2,
+    "rep_ms": 5,
+    "disk_results": false
+  },
+  "runs": [
+    {
+      "group_size": 64,
+      "linear_layers_replaced": 113,
+      "int4": {
+        "perplexity": 1211.9098179634577,
+        "token_weighted_perplexity": 32.28167519603306,
+        "scored_tokens": 288936,
+        "forward_tokens": 291827,
+        "forward_seconds": 114.58737362670898,
+        "forward_tokens_per_second": 2546.7640173923887,
+        "model_storage_bytes": 1181962368,
+        "peak_cuda_allocated_bytes": 1336173056
+      },
+      "forward_speedup": 0.7366304573597157,
+      "storage_compression": 2.0911231989409664,
+      "peak_cuda_compression": 1.9651942569930103
+    },
+    {
+      "group_size": 128,
+      "linear_layers_replaced": 113,
+      "int4": {
+        "perplexity": 1431.141820513199,
+        "token_weighted_perplexity": 33.44774818533015,
+        "scored_tokens": 288936,
+        "forward_tokens": 291827,
+        "forward_seconds": 112.83696325683594,
+        "forward_tokens_per_second": 2586.271303099079,
+        "model_storage_bytes": 1162653824,
+        "peak_cuda_allocated_bytes": 1317741056
+      },
+      "forward_speedup": 0.7480576134450125,
+      "storage_compression": 2.125851114905893,
+      "peak_cuda_compression": 1.9926825562912416
+    },
+    {
+      "group_size": 256,
+      "linear_layers_replaced": 113,
+      "int4": {
+        "perplexity": 1502.473171654216,
+        "token_weighted_perplexity": 36.6641918580234,
+        "scored_tokens": 288936,
+        "forward_tokens": 291827,
+        "forward_seconds": 114.05002032089233,
+        "forward_tokens_per_second": 2558.7632442231265,
+        "model_storage_bytes": 1152999552,
+        "peak_cuda_allocated_bytes": 1307996672
+      },
+      "forward_speedup": 0.7401011346144304,
+      "storage_compression": 2.143651247489817,
+      "peak_cuda_compression": 2.0075277500400244
+    }
+  ]
+}

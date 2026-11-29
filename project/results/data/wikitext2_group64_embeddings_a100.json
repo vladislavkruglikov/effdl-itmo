@@ -1,0 +1,68 @@
+{
+  "model": "unsloth/Llama-3.2-1B-Instruct",
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1/test",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.1+cu132",
+  "unit": "one nonempty dataset record per forward, no truncation or padding",
+  "batch_size": 1,
+  "perplexity_aggregation": "arithmetic mean of per-record perplexities",
+  "add_special_tokens": true,
+  "dataset_rows": 4358,
+  "scored_records": 2891,
+  "min_input_tokens": 3,
+  "max_input_tokens": 555,
+  "input_tokens": 291827,
+  "bf16": {
+    "perplexity": 1436.4463371657293,
+    "token_weighted_perplexity": 26.628205106527066,
+    "scored_tokens": 288936,
+    "forward_tokens": 291827,
+    "forward_seconds": 80.38662549972534,
+    "forward_tokens_per_second": 3630.292952165247,
+    "model_storage_bytes": 2471628928,
+    "peak_cuda_allocated_bytes": 2625839616
+  },
+  "autotune": {
+    "warmup_ms": 2,
+    "rep_ms": 5,
+    "disk_results": false
+  },
+  "runs": [
+    {
+      "group_size": 64,
+      "linear_layers_replaced": 113,
+      "int4": {
+        "perplexity": 1211.9098179634577,
+        "token_weighted_perplexity": 32.28167519603306,
+        "scored_tokens": 288936,
+        "forward_tokens": 291827,
+        "forward_seconds": 108.70695322036744,
+        "forward_tokens_per_second": 2684.529290489976,
+        "model_storage_bytes": 1181962368,
+        "peak_cuda_allocated_bytes": 1336173056
+      },
+      "forward_speedup": 0.7394800711300225,
+      "storage_compression": 2.0911231989409664,
+      "peak_cuda_compression": 1.9651942569930103,
+      "quantized_embeddings": false
+    },
+    {
+      "group_size": 64,
+      "linear_layers_replaced": 113,
+      "int4": {
+        "perplexity": 1328.624616263465,
+        "token_weighted_perplexity": 32.5960852733864,
+        "scored_tokens": 288936,
+        "forward_tokens": 291827,
+        "forward_seconds": 108.29660358428956,
+        "forward_tokens_per_second": 2694.7013141817033,
+        "model_storage_bytes": 656625792,
+        "peak_cuda_allocated_bytes": 810574336
+      },
+      "forward_speedup": 0.7422820553846706,
+      "storage_compression": 3.7641362220508086,
+      "peak_cuda_compression": 3.239480328180536,
+      "quantized_embeddings": true
+    }
+  ]
+}

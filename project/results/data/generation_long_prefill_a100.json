@@ -1,0 +1,263 @@
+{
+  "model": "unsloth/Llama-3.2-1B-Instruct",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.1+cu132",
+  "attention_implementation": "sdpa",
+  "output_lengths": [
+    16
+  ],
+  "batch_sizes": [
+    1
+  ],
+  "warmups_per_batch": 2,
+  "warmup_output_tokens": 16,
+  "repeats_per_case": 3,
+  "run_order_seed": 42,
+  "linear_layers_replaced": 113,
+  "prompts": [
+    {
+      "dataset_rows": [
+        3,
+        3
+      ],
+      "prompt_tokens": 128,
+      "prompt_ids_sha256": "32cbcf92b2fcb86d92043fe689104ceb9d59606dab71546c28a7f0903788b57a"
+    },
+    {
+      "dataset_rows": [
+        3,
+        11
+      ],
+      "prompt_tokens": 512,
+      "prompt_ids_sha256": "4f930ec60e02d7c754dc5e9ef8340b6752dd30cf212d9c3fd1d47fb0471a7afb"
+    },
+    {
+      "dataset_rows": [
+        3,
+        46
+      ],
+      "prompt_tokens": 2048,
+      "prompt_ids_sha256": "9a871bf4e677922a7b2a58847e9995785dd3dc7d5ad19ea0dd634a553eb3a919"
+    }
+  ],
+  "runs": [
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "prefill_ms": 18.192384719848633,
+      "tpot_ms": 16.556851196289063,
+      "e2e_ms": 266.545166015625
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "prefill_ms": 18.145280838012695,
+      "tpot_ms": 16.549069213867188,
+      "e2e_ms": 266.3813171386719
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "prefill_ms": 18.128896713256836,
+      "tpot_ms": 16.664985148111978,
+      "e2e_ms": 268.1036682128906
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "prefill_ms": 27.693056106567383,
+      "tpot_ms": 26.823885091145833,
+      "e2e_ms": 430.05133056640625
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "prefill_ms": 28.015615463256836,
+      "tpot_ms": 26.47811482747396,
+      "e2e_ms": 425.18731689453125
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "prefill_ms": 27.471872329711914,
+      "tpot_ms": 26.291746012369792,
+      "e2e_ms": 421.8480529785156
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "prefill_ms": 19.181568145751953,
+      "tpot_ms": 17.622904459635418,
+      "e2e_ms": 283.5251159667969
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "prefill_ms": 18.924543380737305,
+      "tpot_ms": 17.369020589192708,
+      "e2e_ms": 279.4598388671875
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "prefill_ms": 18.18623924255371,
+      "tpot_ms": 17.075813802083335,
+      "e2e_ms": 274.3234558105469
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "prefill_ms": 29.53830337524414,
+      "tpot_ms": 29.3279052734375,
+      "e2e_ms": 469.4569091796875
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "prefill_ms": 28.696575164794922,
+      "tpot_ms": 28.98336385091146,
+      "e2e_ms": 463.4470520019531
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "prefill_ms": 30.57561683654785,
+      "tpot_ms": 29.861751302083334,
+      "e2e_ms": 478.50189208984375
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "prefill_ms": 32.339969635009766,
+      "tpot_ms": 15.430997721354167,
+      "e2e_ms": 263.804931640625
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "prefill_ms": 30.899200439453125,
+      "tpot_ms": 15.49837646484375,
+      "e2e_ms": 263.3748474121094
+    },
+    {
+      "variant": "bf16",
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "prefill_ms": 30.902271270751953,
+      "tpot_ms": 15.750212605794271,
+      "e2e_ms": 267.15545654296875
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "prefill_ms": 63.33030319213867,
+      "tpot_ms": 23.589410400390626,
+      "e2e_ms": 417.17144775390625
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "prefill_ms": 63.290367126464844,
+      "tpot_ms": 23.585723876953125,
+      "e2e_ms": 417.07623291015625
+    },
+    {
+      "variant": "int4",
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "prefill_ms": 63.270912170410156,
+      "tpot_ms": 23.780352783203124,
+      "e2e_ms": 419.9761962890625
+    }
+  ],
+  "comparison": [
+    {
+      "batch": 1,
+      "prompt_tokens": 128,
+      "output_tokens": 16,
+      "bf16": {
+        "prefill_ms": 18.145280838012695,
+        "tpot_ms": 16.556851196289063,
+        "e2e_ms": 266.545166015625
+      },
+      "int4": {
+        "prefill_ms": 27.693056106567383,
+        "tpot_ms": 26.47811482747396,
+        "e2e_ms": 425.18731689453125
+      },
+      "prefill_slowdown": 1.5261850369685641,
+      "decode_slowdown": 1.5992240622062592,
+      "e2e_slowdown": 1.595179245792837
+    },
+    {
+      "batch": 1,
+      "prompt_tokens": 512,
+      "output_tokens": 16,
+      "bf16": {
+        "prefill_ms": 18.924543380737305,
+        "tpot_ms": 17.369020589192708,
+        "e2e_ms": 279.4598388671875
+      },
+      "int4": {
+        "prefill_ms": 29.53830337524414,
+        "tpot_ms": 29.3279052734375,
+        "e2e_ms": 469.4569091796875
+      },
+      "prefill_slowdown": 1.5608462926143967,
+      "decode_slowdown": 1.6885180786581488,
+      "e2e_slowdown": 1.6798725394055478
+    },
+    {
+      "batch": 1,
+      "prompt_tokens": 2048,
+      "output_tokens": 16,
+      "bf16": {
+        "prefill_ms": 30.902271270751953,
+        "tpot_ms": 15.49837646484375,
+        "e2e_ms": 263.804931640625
+      },
+      "int4": {
+        "prefill_ms": 63.290367126464844,
+        "tpot_ms": 23.589410400390626,
+        "e2e_ms": 417.17144775390625
+      },
+      "prefill_slowdown": 2.0480814038535486,
+      "decode_slowdown": 1.5220568718214091,
+      "e2e_slowdown": 1.5813633397961213
+    }
+  ]
+}
